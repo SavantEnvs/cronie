@@ -1,0 +1,10 @@
+project: savantenvs/cronie
+target: anacron
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/anacron/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/anacron/anacron -T -S . -t @@
+    timeout: 5

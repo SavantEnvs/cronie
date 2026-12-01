@@ -1,0 +1,10 @@
+project: savantenvs/cronie
+target: crontab
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crontab/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/src/crontab -T @@
+    timeout: 5

@@ -1,0 +1,10 @@
+RANDOM_DELAY=10
+-n 0 0 * * sun-sat /bin/true
+0~30 * * * * echo random
+15 3 L * * echo last
+0 12 * feb-apr 1-5 echo weekday
+@hourly echo h
+@monthly echo m
+@yearly echo y
+@annually echo a
+@midnight echo mid

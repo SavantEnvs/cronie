@@ -1,0 +1,10 @@
+project: savantenvs/cronie
+target: cronnext
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cronnext/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/src/cronnext -c -l -t 1767225600 @@
+    timeout: 5

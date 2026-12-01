@@ -1,0 +1,7 @@
+# comment
+
+RANDOM_DELAY=0
+@daily 10 d.job ls
+@weekly 0 w.job ls
+@yearly 1 y.job ls
+30 2 thirty echo 30

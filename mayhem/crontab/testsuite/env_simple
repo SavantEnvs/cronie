@@ -1,0 +1,5 @@
+CRON_TZ=UTC
+CONTENT_TYPE=text/plain
+ MAILFROM = me
+1 2 3 4 5 echo one
+59 23 31 12 7 echo last
